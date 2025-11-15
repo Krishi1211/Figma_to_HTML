@@ -30,3 +30,11 @@ This project converts a specific Figma design file into a single, static HTML/CS
 
 4.  **View the Output:**
     The script will create an `output.html` file in the same directory. Open this file in your browser to see the result.
+## Known Limitations
+
+This script was built to convert one specific mock and has several limitations:
+
+* **No Image Exports:** It does not handle `VECTOR`, `IMAGE`, `ELLIPSE`, or other shape types. It will not export them as SVGs or images.
+* **No Effects:** It does not parse the `effects` property, so `box-shadow` or layer blurs will not be rendered.
+* **Basic Fills:** It only handles `SOLID` and `GRADIENT_LINEAR` fills. It does not support radial gradients, image fills, etc.
+* **Basic Strokes:** It only handles the first solid `stroke` (border) and does not support dashed lines or complex border styles.
